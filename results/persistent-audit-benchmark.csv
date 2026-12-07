@@ -1,0 +1,13 @@
+records,operation,mean_ms,median_ms,p95_ms,min_ms,max_ms
+100,"Persistent append",0.0831,0.0478,0.1142,0.0319,0.9907
+100,"Reload from disk",0.6471,0.5948,0.839,0.5531,1.0084
+100,"Persistent verification",1.2499,1.0998,1.8418,1.066,1.8614
+500,"Persistent append",0.0227,0.0209,0.0344,0.0204,0.0344
+500,"Reload from disk",3.098,2.8191,4.0191,2.3826,4.8228
+500,"Persistent verification",6.5777,6.2832,8.1075,5.8106,8.1207
+1000,"Persistent append",0.0202,0.0186,0.0301,0.018,0.0382
+1000,"Reload from disk",6.5753,5.8781,10.3965,4.7519,10.7541
+1000,"Persistent verification",18.8991,15.3555,41.8649,11.4899,50.7737
+5000,"Persistent append",0.0221,0.022,0.0327,0.0159,0.0402
+5000,"Reload from disk",32.8073,31.8293,41.5065,26.5079,54.7979
+5000,"Persistent verification",65.9453,65.5918,74.3262,55.7958,75.1989

@@ -1,0 +1,249 @@
+
+> sentrybaas-phase4@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: first event links to the genesis hash
+ok 1 - first event links to the genesis hash
+  ---
+  duration_ms: 3.974906
+  ...
+# Subtest: multiple events form a valid hash chain
+ok 2 - multiple events form a valid hash chain
+  ---
+  duration_ms: 1.676833
+  ...
+# Subtest: modified event content is detected
+ok 3 - modified event content is detected
+  ---
+  duration_ms: 0.848365
+  ...
+# Subtest: broken chain link is detected
+ok 4 - broken chain link is detected
+  ---
+  duration_ms: 1.99104
+  ...
+# Subtest: invalid sequence number is detected
+ok 5 - invalid sequence number is detected
+  ---
+  duration_ms: 0.64245
+  ...
+# Subtest: restored records retain their original timestamps and hashes
+ok 6 - restored records retain their original timestamps and hashes
+  ---
+  duration_ms: 0.622182
+  ...
+# Subtest: invalid audit events are rejected
+ok 7 - invalid audit events are rejected
+  ---
+  duration_ms: 0.874143
+  ...
+# Subtest: empty audit log verifies successfully
+ok 8 - empty audit log verifies successfully
+  ---
+  duration_ms: 0.515182
+  ...
+# Subtest: checkpoint records the latest sequence and hash
+ok 9 - checkpoint records the latest sequence and hash
+  ---
+  duration_ms: 12.933073
+  ...
+# Subtest: valid checkpoint verifies against the audit history
+ok 10 - valid checkpoint verifies against the audit history
+  ---
+  duration_ms: 3.238631
+  ...
+# Subtest: new valid entries do not invalidate an earlier checkpoint
+ok 11 - new valid entries do not invalidate an earlier checkpoint
+  ---
+  duration_ms: 5.057509
+  ...
+# Subtest: tampered checkpoint content is detected
+ok 12 - tampered checkpoint content is detected
+  ---
+  duration_ms: 3.485201
+  ...
+# Subtest: checkpoint detects a shortened audit log
+ok 13 - checkpoint detects a shortened audit log
+  ---
+  duration_ms: 3.765595
+  ...
+# Subtest: checkpoint cannot be created from an invalid log
+ok 14 - checkpoint cannot be created from an invalid log
+  ---
+  duration_ms: 3.609964
+  ...
+# Subtest: authorized operator can sign data
+ok 15 - authorized operator can sign data
+  ---
+  duration_ms: 4.187263
+  ...
+# Subtest: valid signature verifies successfully
+ok 16 - valid signature verifies successfully
+  ---
+  duration_ms: 1.0116
+  ...
+# Subtest: modified data fails verification
+ok 17 - modified data fails verification
+  ---
+  duration_ms: 0.841642
+  ...
+# Subtest: analyst cannot sign data
+ok 18 - analyst cannot sign data
+  ---
+  duration_ms: 1.785195
+  ...
+# Subtest: high-risk operator cannot sign data
+ok 19 - high-risk operator cannot sign data
+  ---
+  duration_ms: 0.583821
+  ...
+# Subtest: invalid signing data is rejected
+ok 20 - invalid signing data is rejected
+  ---
+  duration_ms: 0.446354
+  ...
+# Subtest: public key is available in PEM format
+ok 21 - public key is available in PEM format
+  ---
+  duration_ms: 1.57951
+  ...
+# Subtest: invalid verification input is rejected
+ok 22 - invalid verification input is rejected
+  ---
+  duration_ms: 0.473956
+  ...
+# Subtest: persistent audit log writes records to disk
+ok 23 - persistent audit log writes records to disk
+  ---
+  duration_ms: 8.852268
+  ...
+# Subtest: records survive reloading the audit service
+ok 24 - records survive reloading the audit service
+  ---
+  duration_ms: 5.340407
+  ...
+# Subtest: new records continue the existing chain after reload
+ok 25 - new records continue the existing chain after reload
+  ---
+  duration_ms: 2.668305
+  ...
+# Subtest: tampered persisted content is detected on reload
+ok 26 - tampered persisted content is detected on reload
+  ---
+  duration_ms: 3.009813
+  ...
+# Subtest: malformed JSON is rejected
+ok 27 - malformed JSON is rejected
+  ---
+  duration_ms: 2.180684
+  ...
+# Subtest: invalid audit events are rejected
+ok 28 - invalid audit events are rejected
+  ---
+  duration_ms: 1.564823
+  ...
+# Subtest: administrator can register keys
+ok 29 - administrator can register keys
+  ---
+  duration_ms: 2.088633
+  ...
+# Subtest: operator can sign data
+ok 30 - operator can sign data
+  ---
+  duration_ms: 0.286876
+  ...
+# Subtest: analyst can read key records
+ok 31 - analyst can read key records
+  ---
+  duration_ms: 0.255277
+  ...
+# Subtest: analyst cannot sign data
+ok 32 - analyst cannot sign data
+  ---
+  duration_ms: 0.22486
+  ...
+# Subtest: auditor cannot register keys
+ok 33 - auditor cannot register keys
+  ---
+  duration_ms: 0.332191
+  ...
+# Subtest: unknown roles are denied
+ok 34 - unknown roles are denied
+  ---
+  duration_ms: 0.23573
+  ...
+# Subtest: missing identity is denied
+ok 35 - missing identity is denied
+  ---
+  duration_ms: 0.223207
+  ...
+# Subtest: unknown actions are denied
+ok 36 - unknown actions are denied
+  ---
+  duration_ms: 0.2516
+  ...
+# Subtest: trusted activity receives a normal risk score
+ok 37 - trusted activity receives a normal risk score
+  ---
+  duration_ms: 2.370528
+  ...
+# Subtest: unfamiliar IP produces a restricted score
+ok 38 - unfamiliar IP produces a restricted score
+  ---
+  duration_ms: 0.403193
+  ...
+# Subtest: unusual time adds risk points
+ok 39 - unusual time adds risk points
+  ---
+  duration_ms: 0.320779
+  ...
+# Subtest: repeated failures add risk points
+ok 40 - repeated failures add risk points
+  ---
+  duration_ms: 0.307044
+  ...
+# Subtest: combined risk factors trigger high risk
+ok 41 - combined risk factors trigger high risk
+  ---
+  duration_ms: 0.27876
+  ...
+# Subtest: invalid context fails closed
+ok 42 - invalid context fails closed
+  ---
+  duration_ms: 0.268521
+  ...
+# Subtest: low-risk operator can sign data
+ok 43 - low-risk operator can sign data
+  ---
+  duration_ms: 0.552993
+  ...
+# Subtest: restricted operator cannot sign data
+ok 44 - restricted operator cannot sign data
+  ---
+  duration_ms: 1.212155
+  ...
+# Subtest: restricted analyst can read records
+ok 45 - restricted analyst can read records
+  ---
+  duration_ms: 1.978917
+  ...
+# Subtest: high-risk activity is denied
+ok 46 - high-risk activity is denied
+  ---
+  duration_ms: 0.696261
+  ...
+# Subtest: RBAC denial cannot be overridden by low risk
+ok 47 - RBAC denial cannot be overridden by low risk
+  ---
+  duration_ms: 3.411593
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 160.2843

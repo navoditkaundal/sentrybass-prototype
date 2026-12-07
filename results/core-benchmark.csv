@@ -1,0 +1,8 @@
+operation,iterations,mean_us,median_us,p95_us,min_us,max_us
+"RBAC authorization",1000,0.829,0.691,1.102,0.521,10.72
+"Risk calculation",1000,1.576,1.112,4.057,0.772,79.678
+"Risk-aware authorization",1000,2.142,1.903,2.354,1.423,81.472
+"Ed25519 signing",1000,69.112,64.82,86.621,57.858,671.176
+"Ed25519 signature verification",1000,148.71,142.194,169.706,137.175,238.052
+"In-memory audit append",1000,8.802,7.464,8.575,7.074,636.322
+"Audit-chain verification (~1100 records)",100,4264.557,3847.885,6436.923,3322.42,7814.962

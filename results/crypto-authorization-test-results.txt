@@ -1,0 +1,149 @@
+
+> sentrybaas-phase4@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: authorized operator can sign data
+ok 1 - authorized operator can sign data
+  ---
+  duration_ms: 4.030134
+  ...
+# Subtest: valid signature verifies successfully
+ok 2 - valid signature verifies successfully
+  ---
+  duration_ms: 1.150708
+  ...
+# Subtest: modified data fails verification
+ok 3 - modified data fails verification
+  ---
+  duration_ms: 0.692503
+  ...
+# Subtest: analyst cannot sign data
+ok 4 - analyst cannot sign data
+  ---
+  duration_ms: 1.632688
+  ...
+# Subtest: high-risk operator cannot sign data
+ok 5 - high-risk operator cannot sign data
+  ---
+  duration_ms: 0.532173
+  ...
+# Subtest: invalid signing data is rejected
+ok 6 - invalid signing data is rejected
+  ---
+  duration_ms: 0.349192
+  ...
+# Subtest: public key is available in PEM format
+ok 7 - public key is available in PEM format
+  ---
+  duration_ms: 1.663806
+  ...
+# Subtest: invalid verification input is rejected
+ok 8 - invalid verification input is rejected
+  ---
+  duration_ms: 0.451493
+  ...
+# Subtest: administrator can register keys
+ok 9 - administrator can register keys
+  ---
+  duration_ms: 1.865613
+  ...
+# Subtest: operator can sign data
+ok 10 - operator can sign data
+  ---
+  duration_ms: 0.23529
+  ...
+# Subtest: analyst can read key records
+ok 11 - analyst can read key records
+  ---
+  duration_ms: 0.202037
+  ...
+# Subtest: analyst cannot sign data
+ok 12 - analyst cannot sign data
+  ---
+  duration_ms: 0.211735
+  ...
+# Subtest: auditor cannot register keys
+ok 13 - auditor cannot register keys
+  ---
+  duration_ms: 0.297325
+  ...
+# Subtest: unknown roles are denied
+ok 14 - unknown roles are denied
+  ---
+  duration_ms: 0.195495
+  ...
+# Subtest: missing identity is denied
+ok 15 - missing identity is denied
+  ---
+  duration_ms: 0.232935
+  ...
+# Subtest: unknown actions are denied
+ok 16 - unknown actions are denied
+  ---
+  duration_ms: 0.199673
+  ...
+# Subtest: trusted activity receives a normal risk score
+ok 17 - trusted activity receives a normal risk score
+  ---
+  duration_ms: 2.018808
+  ...
+# Subtest: unfamiliar IP produces a restricted score
+ok 18 - unfamiliar IP produces a restricted score
+  ---
+  duration_ms: 0.325628
+  ...
+# Subtest: unusual time adds risk points
+ok 19 - unusual time adds risk points
+  ---
+  duration_ms: 0.236131
+  ...
+# Subtest: repeated failures add risk points
+ok 20 - repeated failures add risk points
+  ---
+  duration_ms: 0.366775
+  ...
+# Subtest: combined risk factors trigger high risk
+ok 21 - combined risk factors trigger high risk
+  ---
+  duration_ms: 0.278049
+  ...
+# Subtest: invalid context fails closed
+ok 22 - invalid context fails closed
+  ---
+  duration_ms: 0.219149
+  ...
+# Subtest: low-risk operator can sign data
+ok 23 - low-risk operator can sign data
+  ---
+  duration_ms: 0.449229
+  ...
+# Subtest: restricted operator cannot sign data
+ok 24 - restricted operator cannot sign data
+  ---
+  duration_ms: 0.230851
+  ...
+# Subtest: restricted analyst can read records
+ok 25 - restricted analyst can read records
+  ---
+  duration_ms: 0.407651
+  ...
+# Subtest: high-risk activity is denied
+ok 26 - high-risk activity is denied
+  ---
+  duration_ms: 0.402151
+  ...
+# Subtest: RBAC denial cannot be overridden by low risk
+ok 27 - RBAC denial cannot be overridden by low risk
+  ---
+  duration_ms: 1.433496
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 123.518812

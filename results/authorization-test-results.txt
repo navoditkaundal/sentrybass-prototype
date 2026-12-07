@@ -1,0 +1,109 @@
+
+> sentrybaas-phase4@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: administrator can register keys
+ok 1 - administrator can register keys
+  ---
+  duration_ms: 1.76829
+  ...
+# Subtest: operator can sign data
+ok 2 - operator can sign data
+  ---
+  duration_ms: 0.224198
+  ...
+# Subtest: analyst can read key records
+ok 3 - analyst can read key records
+  ---
+  duration_ms: 0.186929
+  ...
+# Subtest: analyst cannot sign data
+ok 4 - analyst cannot sign data
+  ---
+  duration_ms: 0.224409
+  ...
+# Subtest: auditor cannot register keys
+ok 5 - auditor cannot register keys
+  ---
+  duration_ms: 0.282507
+  ...
+# Subtest: unknown roles are denied
+ok 6 - unknown roles are denied
+  ---
+  duration_ms: 0.185146
+  ...
+# Subtest: missing identity is denied
+ok 7 - missing identity is denied
+  ---
+  duration_ms: 0.172712
+  ...
+# Subtest: unknown actions are denied
+ok 8 - unknown actions are denied
+  ---
+  duration_ms: 0.206796
+  ...
+# Subtest: trusted activity receives a normal risk score
+ok 9 - trusted activity receives a normal risk score
+  ---
+  duration_ms: 2.031492
+  ...
+# Subtest: unfamiliar IP produces a restricted score
+ok 10 - unfamiliar IP produces a restricted score
+  ---
+  duration_ms: 0.304508
+  ...
+# Subtest: unusual time adds risk points
+ok 11 - unusual time adds risk points
+  ---
+  duration_ms: 0.23528
+  ...
+# Subtest: repeated failures add risk points
+ok 12 - repeated failures add risk points
+  ---
+  duration_ms: 0.243454
+  ...
+# Subtest: combined risk factors trigger high risk
+ok 13 - combined risk factors trigger high risk
+  ---
+  duration_ms: 0.234086
+  ...
+# Subtest: invalid context fails closed
+ok 14 - invalid context fails closed
+  ---
+  duration_ms: 0.253373
+  ...
+# Subtest: low-risk operator can sign data
+ok 15 - low-risk operator can sign data
+  ---
+  duration_ms: 0.475347
+  ...
+# Subtest: restricted operator cannot sign data
+ok 16 - restricted operator cannot sign data
+  ---
+  duration_ms: 0.286134
+  ...
+# Subtest: restricted analyst can read records
+ok 17 - restricted analyst can read records
+  ---
+  duration_ms: 0.380861
+  ...
+# Subtest: high-risk activity is denied
+ok 18 - high-risk activity is denied
+  ---
+  duration_ms: 0.33249
+  ...
+# Subtest: RBAC denial cannot be overridden by low risk
+ok 19 - RBAC denial cannot be overridden by low risk
+  ---
+  duration_ms: 1.337958
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 99.70636

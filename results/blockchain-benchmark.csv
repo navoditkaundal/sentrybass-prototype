@@ -1,0 +1,13 @@
+records,operation,mean_ms,median_ms,p95_ms,min_ms,max_ms
+100,"Local checkpoint creation",1.885,2.077,2.226,1.353,2.226
+100,"Local checkpoint verification",1.491,1.565,2.057,0.851,2.057
+100,"Blockchain anchor + confirmation",178.829,183.216,198.736,154.533,198.736
+100,"On-chain verification",53.952,53.336,59.003,49.516,59.003
+1000,"Local checkpoint creation",9.202,9.803,11.714,6.088,11.714
+1000,"Local checkpoint verification",10.051,10.131,11.472,8.549,11.472
+1000,"Blockchain anchor + confirmation",168.235,174.564,176.386,153.755,176.386
+1000,"On-chain verification",51.167,50.219,55.531,47.752,55.531
+5000,"Local checkpoint creation",36.434,38.311,53.386,17.604,53.386
+5000,"Local checkpoint verification",27.953,20.762,47.106,15.992,47.106
+5000,"Blockchain anchor + confirmation",149.649,146.281,160.489,142.176,160.489
+5000,"On-chain verification",47.044,48.456,50.175,42.5,50.175
